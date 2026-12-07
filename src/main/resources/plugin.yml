@@ -1,17 +1,18 @@
 name: DiaryKeeper
-main: com.lincoln.diary.DiaryPlugin
-version: 1.0.0
+main: com.p2wn.diary.DiaryPlugin
+version: 1.4.11
 api-version: '1.21'
-authors: [ Lincoln ]
-description: One-of-a-kind, owner-editable collectible diaries (indestructible, void-safe, warn on duplicates)
+authors: [ P2wn ]
+description: One-of-a-kind, owner-editable collectible diaries with safe queueing and duplicate warnings
+softdepend: [ Plan, Nexo, floodgate ]
 commands:
   diary:
     description: Diary admin
-    usage: /diary <reload|issue <player>|status <player>>
+    usage: /diary <reload|issue|status|find|restore|purge|scan|repair>
     permission: diary.admin
 
 permissions:
   diary.admin:
     default: op
   diary.notify:
-    default: op   # Give this to mods/staff via LuckPerms
+    default: op
